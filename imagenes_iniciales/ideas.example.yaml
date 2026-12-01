@@ -1,0 +1,43 @@
+configuracion:
+  formato: "4:5"
+  estilo_texto: "oracion_poetica"
+  marca_de_agua:
+    texto: "@[TU_USUARIO]"
+    esquina: "superior-derecha"
+    color_claro: "#F4EFE6"
+    color_oscuro: "#1C1A18"
+    opacidad: 0.50
+
+carruseles:
+  - nombre: "ejemplo_carrusel_01"
+    laminas:
+      - archivo: "01.jpg"
+        salida: "ejemplo_carrusel_01_01.png"
+        rol: "portada"
+        modalidad: "escena_completa"
+        textos:
+          texto: |
+            Aquí va el gancho principal
+            de tu primera lámina.
+            — [Autor / Fuente opcional]
+        resaltar:
+          - "gancho principal"
+        pie:
+          desliza: true
+          color: "#1C1A18"
+        notas: "Portada de ejemplo. Sustituir por tu propio guion generado con prompts/02_director_creativo.md"
+
+      - archivo: "02.jpg"
+        salida: "ejemplo_carrusel_01_02.png"
+        rol: "cierre"
+        modalidad: "escena_completa"
+        textos:
+          texto: |
+            Aquí va la idea de cierre
+            que invita a guardar o reflexionar.
+        resaltar:
+          - "idea de cierre"
+        pie:
+          cta: "Sígueme para más contenido como este"
+          color: "#1C1A18"
+        notas: "Lámina final de ejemplo con llamado a la acción."

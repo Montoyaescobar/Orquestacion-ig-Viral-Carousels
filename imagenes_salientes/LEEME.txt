@@ -1,0 +1,20 @@
+GUÍA DE RECURSOS — imagenes_salientes/
+=======================================
+
+1. QUÉ VA AQUÍ Y PARA QUÉ SE USA:
+   - Es la carpeta de salida donde se guardan las publicaciones terminadas listas para subir a Instagram (PNG en alta resolución 1080x1350 px).
+   - También se generan aquí archivos temporales de apoyo durante el montaje (`_grid_*.jpg` y `_qa_sheet.jpg`), los cuales el Ejecutor limpia al finalizar la revisión visual.
+
+2. NOMBRES Y FORMATOS EXACTOS (ADVERTENCIA SOBRE EJEMPLOS):
+   - Salidas finales: `<nombre_carrusel>_01.png`, `<nombre_carrusel>_02.png`, etc., en formato `.png`.
+   - La carpeta viene vacía intencionalmente (y sus PNGs están ignorados en `.gitignore`) para no subir contenido personal generado a GitHub.
+
+3. ARCHIVOS ÍNDICE O FICHAS ASOCIADAS:
+   - Cada PNG generado aquí nace de una receta individual guardada en `imagenes_salientes/_recetas/<nombre_lamina>.json` (donde `"salida"` apunta a esta carpeta).
+
+4. QUÉ ARCHIVO DE CÓDIGO Y QUÉ PROMPT ACTUALIZAR SI CAMBIAS ESTO:
+   - Código del motor: `.claude/skills/instagram-editor/scripts/render.py` (guarda el resultado en la ruta `"salida"` y construye `--qa-sheet`).
+   - Prompts a actualizar si cambias la carpeta de destino, resolución o formato:
+     * `prompts/03_ejecutor.md`
+     * `.claude/skills/instagram-editor/SKILL.md` (y `prompts/05_skill_editor_instagram.md`)
+     * `prompts/04_manager_social.md` (recibe e inspecciona estas imágenes finales para redactar el copy).

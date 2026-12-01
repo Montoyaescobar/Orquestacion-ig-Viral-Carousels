@@ -1,0 +1,20 @@
+GUÍA DE RECURSOS — imagenes_iniciales/
+=======================================
+
+1. QUÉ VA AQUÍ Y PARA QUÉ SE USA:
+   - Aquí colocas las imágenes base generadas externamente (ilustraciones, fotografías o fondos en proporción 4:5) antes de añadirles tipografía y acabado.
+   - También vive aquí el archivo maestro `ideas.yaml` con los textos, roles, énfasis y pies de página de cada carrusel o post único.
+
+2. NOMBRES Y FORMATOS EXACTOS (ADVERTENCIA SOBRE EJEMPLOS):
+   - Imágenes base: nómbralas en orden numérico sencillo (`01.jpg`, `02.jpg`, `03.jpg`... o `.png` / `.webp`), idealmente en proporción 4:5 (ej. 1080x1350 o superior).
+   - Archivo de guion activo: `ideas.yaml`.
+     * NOTA: Por limpieza para GitHub no se incluyen imágenes personales ni `ideas.yaml` privado; se incluye únicamente `ideas.example.yaml` como plantilla de ejemplo adaptable. Copia o renombra `ideas.example.yaml` a `ideas.yaml` para hacer tu primera prueba.
+
+3. ARCHIVOS ÍNDICE O FICHAS ASOCIADAS:
+   - `imagenes_iniciales/ideas.yaml` es la ficha YAML que conecta tus imágenes base (`archivo: "01.jpg"`) con las recetas `.json` que generará el Ejecutor en `imagenes_salientes/_recetas/`.
+
+4. QUÉ ARCHIVO DE CÓDIGO Y QUÉ PROMPT ACTUALIZAR SI CAMBIAS ESTO:
+   - Código del motor: `.claude/skills/instagram-editor/scripts/render.py` (lee la clave `"entrada"` de cada receta JSON).
+   - Prompts a actualizar si cambias nombres de carpeta, esquema de `ideas.yaml` o formato (ej. 4:5 vs 1:1):
+     * `prompts/02_director_creativo.md` (escribe `ideas.yaml` y los prompts de imagen)
+     * `prompts/03_ejecutor.md` y `.claude/skills/instagram-editor/SKILL.md` (leen `ideas.yaml` y las imágenes base).

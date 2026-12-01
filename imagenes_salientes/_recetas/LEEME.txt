@@ -1,0 +1,20 @@
+GUÍA DE RECURSOS — imagenes_salientes/_recetas/
+================================================
+
+1. QUÉ VA AQUÍ Y PARA QUÉ SE USA:
+   - Contiene las recetas individuales `.json` de cada lámina (coordenadas de texto, tipografía, estilo de caja `tinta` / `glass` / `noticia`, señalamientos SVG, pie y marca de agua).
+   - El motor `render.py` lee estos `.json` (uno por uno o en lote con `--batch`) para producir los PNG finales en `imagenes_salientes/`.
+
+2. NOMBRES Y FORMATOS EXACTOS (ADVERTENCIA SOBRE EJEMPLOS):
+   - Formato: JSON UTF-8 válido (`<nombre_carrusel>_01.json`, `<nombre_carrusel>_02.json`, etc.).
+   - La carpeta inicia vacía (y sus `.json` generados están ignorados en `.gitignore`); consulta los ejemplos válidos en `.claude/skills/instagram-editor/SKILL.md` o en `PERSONALIZACION.md` (Sección 5).
+
+3. ARCHIVOS ÍNDICE O FICHAS ASOCIADAS:
+   - Cada receta `.json` traduce una lámina de `imagenes_iniciales/ideas.yaml` y referencia una imagen de `imagenes_iniciales/` en `"entrada"` y un PNG de `imagenes_salientes/` en `"salida"`.
+
+4. QUÉ ARCHIVO DE CÓDIGO Y QUÉ PROMPT ACTUALIZAR SI CAMBIAS ESTO:
+   - Código del motor: `.claude/skills/instagram-editor/scripts/render.py`.
+   - Prompts a actualizar si cambias estilos de caja, fuentes, colores o márgenes por defecto:
+     * `.claude/skills/instagram-editor/SKILL.md` (y `prompts/05_skill_editor_instagram.md`)
+     * `prompts/03_ejecutor.md`
+     * `PERSONALIZACION.md` (Bloques 3, 5 y Sección 5).

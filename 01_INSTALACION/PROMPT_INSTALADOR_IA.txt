@@ -1,0 +1,25 @@
+Actúa como Ingeniero de Configuración e Instalación para este proyecto (`Viralpublications-carousel-universalStudio`).
+Tu objetivo es dejar este repositorio listo para funcionar en mi computadora actual sin modificar la lógica de `render.py` ni romper el flujo de los 4 agentes.
+
+Ejecuta estos pasos en orden y confirma cada resultado con evidencia real:
+
+1. **Detecta la ruta actual del workspace** donde estás ejecutando esta orden. Si encuentras algún archivo de configuración o documentación que conserve el marcador `TU_NOMBRE_DE_USUARIO` o la ruta de ejemplo `C:\Users\TU_NOMBRE_DE_USUARIO\Desktop\carrusel_publicationViral_universal`, pregúntame si deseo actualizarlo a mi ruta real actual (no modifiques `prompts/` salvo que yo te pida personalizar mi marca).
+
+2. **Verifica requisitos del sistema (sin instalar nada innecesario):**
+   - Comprueba si existe **Python 3.10 o superior** (`python --version` o `py --version`). Si falta, sugiere o instala con `winget install Python.Python.3.12`.
+   - Comprueba si está instalado **Google Chrome** o **Microsoft Edge** (necesario para el renderizado headless de `render.py`). Si no encuentra ninguno, avísame e indica cómo instalar Chrome (`winget install Google.Chrome`).
+   - Nota: este proyecto **NO requiere Node.js, FFmpeg, archivo `.env` ni API keys externas**.
+
+3. **Configura el entorno Python e instala dependencias:**
+   - Crea un entorno virtual `.venv` en la raíz del proyecto (o usa el Python del sistema si lo prefiero, preguntándome primero) e instala `pillow`:
+     `python -m venv .venv`
+     `.\.venv\Scripts\python.exe -m pip install --upgrade pip pillow`
+
+4. **Prepara las carpetas y personalización opcional (pregúntame antes de modificar marca o descargar fuentes):**
+   - Verifica que existan `imagenes_iniciales/`, `imagenes_salientes/`, `imagenes_salientes/_recetas/` y `assets/Cormorant_Garamond/`.
+   - Si `imagenes_iniciales/ideas.yaml` no existe todavía, pregúntame si quiero copiar `imagenes_iniciales/ideas.example.yaml` como `imagenes_iniciales/ideas.yaml` para hacer la primera prueba.
+   - Pregúntame: *"¿Quieres usar este estudio con otro nicho o marca ahora mismo (por ejemplo Noticias, Gaming o Poemas como indica `PERSONALIZACION.md`), o lo dejamos en modo plantilla neutra por ahora?"*
+
+5. **Ejecuta la verificación técnica final:**
+   - Corre `python .claude/skills/instagram-editor/scripts/render.py --check` y `--help` (o usando `.\.venv\Scripts\python.exe`) y verifica que ambos respondan con código de salida 0 sin errores de importación.
+   - Confírmame por escrito: versión de Python, estado de Pillow, navegador detectado (Chrome/Edge), fuentes detectadas y el siguiente paso para crear mi primer carrusel.

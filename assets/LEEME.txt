@@ -1,0 +1,23 @@
+GUÍA DE RECURSOS — assets/
+===========================
+
+1. QUÉ VA AQUÍ Y PARA QUÉ SE USA:
+   - Aquí van las tipografías locales del estudio (en subcarpetas con su nombre) y el logotipo opcional de tu marca (`logo.png`).
+   - El motor local `render.py` carga automáticamente todas las fuentes que existan dentro de `assets/` para usarlas en tus láminas 4:5 (1080x1350).
+
+2. NOMBRES Y FORMATOS EXACTOS (ADVERTENCIA SOBRE EJEMPLOS):
+   - Tipografías: coloca los archivos `.ttf`, `.otf` o `.woff2` dentro de una subcarpeta usando guiones bajos en lugar de espacios (ej. `assets/Montserrat/` para usar `"fuente": "Montserrat"`).
+     * NOTA: La carpeta `Cormorant_Garamond/` incluida tiene licencia abierta (OFL.txt) y viene lista como fuente de ejemplo por defecto. Puedes conservarla o añadir tus propias fuentes de Google Fonts.
+   - Logo personal (NO incluido por privacidad): si deseas usar imagen de logo en lugar o junto a la marca de agua de texto, guarda tu archivo exactamente como:
+     `assets/logo.png` (formato PNG con fondo transparente).
+
+3. ARCHIVOS ÍNDICE O FICHAS ASOCIADAS:
+   - No hay un índice central de fuentes; `render.py` detecta automáticamente todas las subcarpetas de `assets/`.
+   - Cuando uses una fuente nueva o `logo.png`, el Ejecutor solo referencia el nombre exacto en la receta `.json` de cada lámina dentro de `imagenes_salientes/_recetas/`.
+
+4. QUÉ ARCHIVO DE CÓDIGO Y QUÉ PROMPT ACTUALIZAR SI CAMBIAS ESTO:
+   - Código del motor: `.claude/skills/instagram-editor/scripts/render.py` (ya soporta autodetección de fuentes y parámetro `"fuente"` sin editar Python).
+   - Prompts / Skill a actualizar si cambias la tipografía oficial o logo de tu marca:
+     * `.claude/skills/instagram-editor/SKILL.md` (y su espejo `prompts/05_skill_editor_instagram.md`)
+     * `prompts/03_ejecutor.md`
+     * Guía rápida asistida por IA: `PERSONALIZACION.md` (Bloque 1 y Bloque 3).
